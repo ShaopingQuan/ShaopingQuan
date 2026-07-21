@@ -13,5 +13,5 @@
 ## Publications
 [Google Scholar](https://scholar.google.com/citations?user=c5wbz_kAAAAJ&hl=en)
 
-## LinkedIn
-
+## Homepage
+[LinkedIn](https://www.linkedin.com/in/shaoping-quan-027a6633)
