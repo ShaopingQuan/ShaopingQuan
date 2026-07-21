@@ -13,5 +13,5 @@
 ## Publications
 [Google Scholar](https://scholar.google.com/citations?user=c5wbz_kAAAAJ&hl=en)
 
-## Contact
-[Homepage](https://sites.google.com/site/shaopingquan2012)
+## LinkedIn
+
