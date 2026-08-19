@@ -8,7 +8,7 @@
 - **[Flash-X](https://github.com/Flash-X/Flash-X)** — Open-source multiphysics simulation code.
   Contributed HPC application enabling and performance optimization on Aurora; Code contributions submitted via patch/review process
 
- - **[AI and ML notebooks] (https://github.com/ShaopingQuan/ML-AI-notebooks)**
+ - **[AI and ML notebooks](https://github.com/ShaopingQuan/ML-AI-notebooks)**
    Image labeling and captioning using CNN and RNN, regression, cluster, classification, and reinforcement learning
 
 ## Publications
